@@ -39,6 +39,8 @@ On Minecraft 26.4–26.4.1, NeoForge and Forge are separate loaders that do not 
 
 Install the matching mod jar on **both the client and server**, on every loader. Fabric also needs Fabric API on both sides. The mod adds new blocks and items that both sides must know about.
 
+A client without the mod cannot play on a server that has it. Fabric refuses the connection and names the missing mod. NeoForge and Forge let the client join, but it is disconnected with "Network Protocol Error" as soon as it receives one of the mod's blocks.
+
 In singleplayer, install it in your own game; the built-in server runs it.
 
 ## Configuration
